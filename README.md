@@ -61,6 +61,10 @@ See the submodule `ph-oton-bootstrap4-demo` for a working example project with B
 
 ## News and noteworthy
 
+v10.2.6 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CPhotonBootstrap4Version` in `ph-oton-bootstrap4` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-oton-bootstrap4-version.properties`
+
 v10.2.5 - 2026-11-14
 * Added the new BOM artifact `ph-oton-bootstrap4-bom` that contains only the ph-oton-bootstrap4 artifacts.
   It should be used instead of `ph-oton-bootstrap4-parent-pom` for importing.
